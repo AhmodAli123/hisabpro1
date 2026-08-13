@@ -1,0 +1,6 @@
+{
+  "name": "HisabPro",
+  "description": "Offline Personal Finance Manager",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
